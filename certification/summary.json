@@ -1,0 +1,32 @@
+{
+  "total_components": 14,
+  "certified_components": 8,
+  "provisional_components": 6,
+  "by_tier": {
+    "core": {
+      "total": 5,
+      "certified": 3,
+      "provisional": 2
+    },
+    "standard": {
+      "total": 5,
+      "certified": 3,
+      "provisional": 2
+    },
+    "experimental": {
+      "total": 4,
+      "certified": 2,
+      "provisional": 2
+    }
+  },
+  "certified_slugs": [
+    "config-loader",
+    "event-bus",
+    "feature-flag",
+    "http-client",
+    "metrics-sink",
+    "retry-policy",
+    "sandbox-runner",
+    "telemetry-relay"
+  ]
+}
