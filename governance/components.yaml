@@ -1,0 +1,57 @@
+components:
+  - slug: telemetry-relay
+    owner: arun-k
+    tier: core
+    branch: feature/telemetry-relay
+  - slug: auth-gateway
+    owner: priya-dev
+    tier: core
+    branch: feature/auth-gateway
+  - slug: event-bus
+    owner: matteo
+    tier: core
+    branch: feature/event-bus
+  - slug: config-loader
+    owner: sana-ops
+    tier: core
+    branch: feature/config-loader
+  - slug: policy-engine
+    owner: owen-m
+    tier: core
+    branch: feature/policy-engine
+  - slug: http-client
+    owner: lucia
+    tier: standard
+    branch: feature/http-client
+  - slug: retry-policy
+    owner: danielr
+    tier: standard
+    branch: feature/retry-policy
+  - slug: json-codec
+    owner: hana
+    tier: standard
+    branch: feature/json-codec
+  - slug: metrics-sink
+    owner: igor
+    tier: standard
+    branch: feature/metrics-sink
+  - slug: cache-store
+    owner: mei-lin
+    tier: standard
+    branch: feature/cache-store
+  - slug: sandbox-runner
+    owner: rafi
+    tier: experimental
+    branch: feature/sandbox-runner
+  - slug: feature-flag
+    owner: tessa
+    tier: experimental
+    branch: feature/feature-flag
+  - slug: scratchpad
+    owner: noor
+    tier: experimental
+    branch: feature/scratchpad
+  - slug: proto-lab
+    owner: caleb
+    tier: experimental
+    branch: feature/proto-lab

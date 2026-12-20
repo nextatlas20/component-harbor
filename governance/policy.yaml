@@ -1,0 +1,13 @@
+required_artifacts:
+  core:
+    - README.md
+    - component.yaml
+    - CHANGELOG.md
+    - tests/test_component.py
+  standard:
+    - README.md
+    - component.yaml
+    - tests/test_component.py
+  experimental:
+    - README.md
+    - component.yaml
